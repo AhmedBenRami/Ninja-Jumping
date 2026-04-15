@@ -1,0 +1,10 @@
+#!/bin/bash
+
+Made_files=$(find Code -type f -iname "*.cpp") #return a list of cpp files
+
+
+g++ $Made_files -I Code/include/core -I Code/include/class -I Lib_Includes -L Lib_Linux_Version -l raylib -lGL -lm -lpthread -ldl -lrt -lX11
+
+
+# Object_files=$(find . -type f -iname "*.gch") #to return list of unneccessary object files
+# rm -rf $Object_files
